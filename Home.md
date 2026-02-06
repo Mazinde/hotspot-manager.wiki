@@ -8,7 +8,7 @@ The hotspot-manager allows the access to the internet, e.g. through voucher crea
 
 For day-to-day tasks, the hotspot manager gives an easy interface that interacts with the LNCC to establish new functionalities, e.g. creation access vouchers. 
 
-[A picture of the Voucher control login page](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/login-page.png)
+[A picture of the Voucher control login page](image/login-page.png)
 
 ### Functionality of the hotspot manager
 White list/black list (Josef)
