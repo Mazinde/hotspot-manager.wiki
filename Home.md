@@ -7,15 +7,19 @@ _(iii)_ voucher
 The hotspot-manager allows the access to the internet, e.g. through voucher creation, enabling domains and other local actions on the local network control centre (LNCC). Our solution is based on Mikrotik routers, e.g. the RDB52G, running Winbox. Using Winbox requires specific knowledge, and is not user friendly. 
 
 For day-to-day tasks, the hotspot manager gives an easy interface that interacts with the LNCC to establish new functionalities, e.g. creation access vouchers. 
+1. Voucher control login page
+![Voucher control login page](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/login-page.png)
 
-![A picture of the Voucher control login page](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/login-page.png)
+2. Voucher Control Dashboard
+![Voucher Control Dashboard](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/voucher-dasboard.png)
 
-![Voucher Contral Dashboard](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/voucher-dasboard.png)
-
+3. Profile Creation Page
 ![Profile Creation Page](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/voucher-profile.png)
 
+4. Voucher Creation Page
 ![Voucher Creation Page](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/voucher-batch.png)
 
+5. Access list Contral / walled - garden
 ![Access list Contral](https://github.com/Mazinde/hotspot-manager/blob/7dfd39c74daac164d04783d62605120794dc3c2f/image/walled-garden.png)
 
 ### Functionality of the hotspot manager
