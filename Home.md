@@ -46,7 +46,7 @@ Connectivity (cabling)
 
 Instructions for Setting Up Hotspot Manager using PHP Chrome Desktop:
 
-1. Click the [Hotspot Manager](https://github.com/Mazinde/hotspot-manager.git) to download the Hotspot Manager RAR file. click Code icon to see the option to download the RAR folder.
+1. Click the [Hotspot Manager](https://github.com/Mazinde/hotspot-manager.git) link to download the Hotspot Manager RAR file. Click the Code icon to see the option to download the RAR folder.
 <img width="966" height="532" alt="image" src="https://github.com/user-attachments/assets/bcb8ad05-a3f0-4833-82c4-037f7740362c" />
 
 2. Extract the contents to your PC.
