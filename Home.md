@@ -50,9 +50,17 @@ Instructions for Setting Up Hotspot Manager using PHP Chrome Desktop:
 <img width="966" height="532" alt="image" src="https://github.com/user-attachments/assets/bcb8ad05-a3f0-4833-82c4-037f7740362c" />
 
 2. Extract the contents to your PC.
-3. Download the [Php Chrome Desktop](https://github.com/cztomczak/phpdesktop/releases) and extract it as well.
+3. Download the [Php Chrome Desktop](https://github.com/cztomczak/phpdesktop/releases) based on your operating system and extract it as well.
 4. Open the PHP Chrome Desktop folder, navigate to the "www" folder, select all the files in that folder, and delete them.
 5. Now, go to the folder where you extracted Hotspot Manager, select all the files, copy them, and then paste them into the "www" folder of the PHP Chrome Desktop.
 
-
 ### Usage 
+6. Go back one level from the "www" folder to see all the files and folders of the PHP Chrome Desktop. 
+7. Locate the file named `phpdesktop.exe` and double-click it to open the application. The interface will be as shown in the screenshot mentioned above.
+
+### Precautions
+1. For this setup, if you happen to encounter a connection refusal or are unable to log in, please make sure you are connected to your MikroTik WiFi. When redirected to the login page, log in as a voucher user using the default credentials: username "admin" and password "123." Once you open `phpdesktop.exe`, you should be able to log in and start operating.
+
+2. Please note that the application has some limitations. For instance, when creating vouchers, they are generated and posted to the MikroTik database, but you may receive an error. If this happens, simply close the application and reopen it to see the created vouchers. Additionally, the delete function is not working properly; any cleaning control should be performed through the MikroTik Winbox rather than this application due to its limitations.
+
+
